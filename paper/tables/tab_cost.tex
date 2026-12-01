@@ -1,0 +1,13 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.05cm}cc>{\raggedright\arraybackslash}p{3.05cm}r@{}}
+\toprule
+Protocol & Up & Down & Extra client work & Circuits \\
+\midrule
+FedAvg, FedAvgM, FedProx & $P$ & $P$ & none & 1.00$\times$ \\
+FedPA & $2P$ & $P$ & local sampling chain & 1.00$\times$ \\
+FOLA & $2P$ & $2P$ & squared per-example gradients & 1.00$\times$ \\
+pFedBayes & $2P$ & $2P$ & training through sampled angles & 1.00$\times$ \\
+FedBE & $P$ & $P$ & none; server distils on its own data & 2.30$\times$ \\
+FA-LD & $P$ & $P$ & Langevin noise in local steps & 1.00$\times$ \\
+FedTorus & $2P{+}2$ & $3P$ & one Jacobian pass, two validation passes & 1.34$\times$ \\
+\bottomrule
+\end{tabular}

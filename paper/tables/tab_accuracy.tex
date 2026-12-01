@@ -1,0 +1,33 @@
+\begin{tabular}{@{}llll|cccccccc|c@{}}
+\toprule
+\textbf{Data} & $d$ & $n$ & \textbf{Partition} & \textsc{FedAvg} & \textsc{FedAvgM} & \textsc{FedProx} & \textsc{FedPA} & \textsc{FOLA} & \textsc{pFedBayes} & \textsc{FedBE} & \textsc{FA-LD} & \textsc{FedTorus} \textbf{(Ours)} \\
+\midrule
+\multicolumn{13}{@{}l}{\emph{Accuracy under non-IID data (\S\ref{sec:rq1})}} \\
+moons & 2 & 4 & IID & .940\,{\tiny$\pm$.015} & .937\,{\tiny$\pm$.021} & .941\,{\tiny$\pm$.011} & .933\,{\tiny$\pm$.018} & \textbf{.947}\,{\tiny$\pm$.009} & .917\,{\tiny$\pm$.036} & .923\,{\tiny$\pm$.014} & .923\,{\tiny$\pm$.034} & .940\,{\tiny$\pm$.022} \\
+moons & 2 & 4 & Dir(0.3) & .934\,{\tiny$\pm$.007} & .931\,{\tiny$\pm$.010} & \textbf{.937}\,{\tiny$\pm$.018} & .706\,{\tiny$\pm$.203} & .931\,{\tiny$\pm$.013} & .902\,{\tiny$\pm$.036} & .886\,{\tiny$\pm$.053} & .934\,{\tiny$\pm$.017} & .929\,{\tiny$\pm$.023} \\
+moons & 2 & 4 & Dir(0.1) & .893\,{\tiny$\pm$.047} & .886\,{\tiny$\pm$.050} & .916\,{\tiny$\pm$.035} & .639\,{\tiny$\pm$.157} & \textbf{.922}\,{\tiny$\pm$.026} & .887\,{\tiny$\pm$.040} & .824\,{\tiny$\pm$.049} & .911\,{\tiny$\pm$.063} & .906\,{\tiny$\pm$.032} \\
+moons & 4 & 4 & IID & .883\,{\tiny$\pm$.026} & .884\,{\tiny$\pm$.026} & .878\,{\tiny$\pm$.025} & .866\,{\tiny$\pm$.024} & .883\,{\tiny$\pm$.025} & .787\,{\tiny$\pm$.047} & .874\,{\tiny$\pm$.015} & .698\,{\tiny$\pm$.056} & \textbf{.885}\,{\tiny$\pm$.025} \\
+moons & 4 & 4 & Dir(0.3) & .858\,{\tiny$\pm$.029} & .856\,{\tiny$\pm$.059} & .856\,{\tiny$\pm$.033} & .686\,{\tiny$\pm$.161} & .858\,{\tiny$\pm$.039} & .782\,{\tiny$\pm$.031} & .783\,{\tiny$\pm$.062} & .723\,{\tiny$\pm$.061} & \textbf{.880}\,{\tiny$\pm$.022} \\
+moons & 8 & 8 & IID & .805\,{\tiny$\pm$.030} & .815\,{\tiny$\pm$.021} & .781\,{\tiny$\pm$.047} & .776\,{\tiny$\pm$.030} & .794\,{\tiny$\pm$.030} & .706\,{\tiny$\pm$.072} & .789\,{\tiny$\pm$.028} & .674\,{\tiny$\pm$.041} & \textbf{.822}\,{\tiny$\pm$.021} \\
+moons & 8 & 8 & Dir(0.3) & .773\,{\tiny$\pm$.034} & .794\,{\tiny$\pm$.032} & .764\,{\tiny$\pm$.035} & .527\,{\tiny$\pm$.033} & .769\,{\tiny$\pm$.028} & .716\,{\tiny$\pm$.033} & .754\,{\tiny$\pm$.019} & .699\,{\tiny$\pm$.045} & \textbf{.812}\,{\tiny$\pm$.028} \\
+random & 2 & 4 & IID & .884\,{\tiny$\pm$.021} & .885\,{\tiny$\pm$.016} & .882\,{\tiny$\pm$.021} & .881\,{\tiny$\pm$.021} & .885\,{\tiny$\pm$.020} & .870\,{\tiny$\pm$.023} & .879\,{\tiny$\pm$.016} & .874\,{\tiny$\pm$.020} & \textbf{.888}\,{\tiny$\pm$.015} \\
+random & 2 & 4 & Dir(0.3) & .879\,{\tiny$\pm$.010} & \textbf{.884}\,{\tiny$\pm$.017} & .883\,{\tiny$\pm$.011} & .796\,{\tiny$\pm$.093} & .879\,{\tiny$\pm$.015} & .875\,{\tiny$\pm$.014} & .874\,{\tiny$\pm$.021} & .870\,{\tiny$\pm$.023} & .883\,{\tiny$\pm$.009} \\
+random & 2 & 4 & Dir(0.1) & .876\,{\tiny$\pm$.016} & .869\,{\tiny$\pm$.016} & .872\,{\tiny$\pm$.016} & .691\,{\tiny$\pm$.166} & .865\,{\tiny$\pm$.019} & .874\,{\tiny$\pm$.007} & .784\,{\tiny$\pm$.116} & .875\,{\tiny$\pm$.004} & \textbf{.882}\,{\tiny$\pm$.013} \\
+random & 4 & 4 & IID & .871\,{\tiny$\pm$.023} & .863\,{\tiny$\pm$.029} & .867\,{\tiny$\pm$.029} & .817\,{\tiny$\pm$.109} & .862\,{\tiny$\pm$.031} & .741\,{\tiny$\pm$.089} & .850\,{\tiny$\pm$.048} & .699\,{\tiny$\pm$.058} & \textbf{.878}\,{\tiny$\pm$.021} \\
+random & 4 & 4 & Dir(0.3) & .855\,{\tiny$\pm$.045} & .866\,{\tiny$\pm$.024} & .849\,{\tiny$\pm$.052} & .734\,{\tiny$\pm$.113} & .849\,{\tiny$\pm$.053} & .751\,{\tiny$\pm$.103} & .822\,{\tiny$\pm$.034} & .698\,{\tiny$\pm$.081} & \textbf{.870}\,{\tiny$\pm$.032} \\
+random & 8 & 8 & IID & .761\,{\tiny$\pm$.117} & \textbf{.771}\,{\tiny$\pm$.117} & .719\,{\tiny$\pm$.104} & .730\,{\tiny$\pm$.113} & .758\,{\tiny$\pm$.121} & .616\,{\tiny$\pm$.098} & .753\,{\tiny$\pm$.117} & .611\,{\tiny$\pm$.105} & .771\,{\tiny$\pm$.113} \\
+random & 8 & 8 & Dir(0.3) & .709\,{\tiny$\pm$.082} & \textbf{.762}\,{\tiny$\pm$.068} & .692\,{\tiny$\pm$.064} & .507\,{\tiny$\pm$.008} & .689\,{\tiny$\pm$.036} & .610\,{\tiny$\pm$.080} & .616\,{\tiny$\pm$.042} & .624\,{\tiny$\pm$.109} & .758\,{\tiny$\pm$.086} \\
+\midrule
+\multicolumn{4}{@{}l}{Mean accuracy} & .852 & .857 & .845 & .735 & .849 & .788 & .815 & .772 & \textbf{.864} \\
+\multicolumn{4}{@{}l}{Mean rank, accuracy} & 3.29 & 3.07 & 4.07 & 7.86 & 3.79 & 7.29 & 6.64 & 7.00 & \textbf{2.00} \\
+\multicolumn{4}{@{}l}{Mean rank, NLL} & 3.29 & 3.00 & 4.14 & 7.79 & 4.07 & 7.21 & 6.57 & 7.14 & \textbf{1.79} \\
+\multicolumn{4}{@{}l}{Mean rank, Brier score} & 3.36 & 2.86 & 4.21 & 7.79 & 4.00 & 7.14 & 6.71 & 7.00 & \textbf{1.93} \\
+\multicolumn{4}{@{}l}{Mean rank, ECE} & 4.29 & 4.50 & 4.14 & 7.43 & 3.57 & 5.86 & 6.64 & 5.07 & \textbf{3.50} \\
+\midrule
+\multicolumn{13}{@{}l}{\emph{Scaling study (\S\ref{sec:rq3})}} \\
+moons & 12 & 12 & Dir(0.3) & .750\,{\tiny$\pm$.040} & \textbf{.787}\,{\tiny$\pm$.029} & .739\,{\tiny$\pm$.059} & -- & .759\,{\tiny$\pm$.044} & .672\,{\tiny$\pm$.095} & -- & -- & .779\,{\tiny$\pm$.035} \\
+moons & 16 & 16 & Dir(0.3) & .629\,{\tiny$\pm$.065} & .650\,{\tiny$\pm$.085} & .604\,{\tiny$\pm$.088} & -- & .622\,{\tiny$\pm$.096} & .574\,{\tiny$\pm$.065} & -- & -- & \textbf{.653}\,{\tiny$\pm$.096} \\
+random & 12 & 12 & Dir(0.3) & .634\,{\tiny$\pm$.102} & .660\,{\tiny$\pm$.085} & .621\,{\tiny$\pm$.070} & -- & .645\,{\tiny$\pm$.069} & .611\,{\tiny$\pm$.079} & -- & -- & \textbf{.668}\,{\tiny$\pm$.086} \\
+random & 16 & 16 & Dir(0.3) & .613\,{\tiny$\pm$.083} & .634\,{\tiny$\pm$.103} & .605\,{\tiny$\pm$.085} & -- & .610\,{\tiny$\pm$.098} & .581\,{\tiny$\pm$.085} & -- & -- & \textbf{.640}\,{\tiny$\pm$.112} \\
+\bottomrule
+\end{tabular}
