@@ -1,0 +1,72 @@
+{
+ "_setting": {
+  "dataset": "random",
+  "d": 4,
+  "qubits": 4,
+  "alpha": "inf",
+  "seed": 7
+ },
+ "FedAvg": {
+  "choice": "default",
+  "T": 0.6672413136660981,
+  "acc": 0.852,
+  "acc_recorded": 0.852,
+  "seconds": 5.0652711391448975
+ },
+ "FedAvgM": {
+  "choice": "default",
+  "T": 0.9118085356425053,
+  "acc": 0.827,
+  "acc_recorded": 0.827,
+  "seconds": 1.2449679374694824
+ },
+ "FedProx": {
+  "choice": "default",
+  "T": 0.6865797128260015,
+  "acc": 0.857,
+  "acc_recorded": 0.857,
+  "seconds": 1.2281653881072998
+ },
+ "FedPA": {
+  "choice": "default",
+  "T": 1.342106383257024,
+  "acc": 0.629,
+  "acc_recorded": 0.629,
+  "seconds": 1.18385910987854
+ },
+ "FOLA": {
+  "choice": "default",
+  "T": 0.8656887002406636,
+  "acc": 0.838,
+  "acc_recorded": 0.838,
+  "seconds": 1.5094926357269287
+ },
+ "pFedBayes": {
+  "choice": "s=1.0",
+  "T": 1.404004175116682,
+  "acc": 0.673,
+  "acc_recorded": 0.673,
+  "seconds": 4.468125343322754
+ },
+ "FedBE": {
+  "choice": "default",
+  "T": 0.5495162177784452,
+  "acc": 0.781,
+  "acc_recorded": 0.781,
+  "seconds": 4.063961982727051
+ },
+ "FA-LD": {
+  "choice": "point",
+  "T": 1.34438504122594,
+  "acc": 0.63,
+  "acc_recorded": 0.63,
+  "seconds": 7.762002468109131
+ },
+ "FedTorus": {
+  "choice": "s=4.0",
+  "T": 0.7191336368144128,
+  "acc": 0.878,
+  "acc_recorded": 0.878,
+  "seconds": 8.648070573806763
+ }
+}

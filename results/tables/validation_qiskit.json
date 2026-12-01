@@ -1,0 +1,42 @@
+{
+  "statevector_n3": {
+    "max_abs_err": 4.981966894579415e-09
+  },
+  "param_shift_n3": {
+    "max_abs_err": 3.244320878614815e-08
+  },
+  "statevector_n4": {
+    "max_abs_err": 4.1321192134624596e-08
+  },
+  "param_shift_n4": {
+    "max_abs_err": 1.0491180927121868e-07
+  },
+  "statevector_n6": {
+    "max_abs_err": 3.693286176886801e-08
+  },
+  "param_shift_n6": {
+    "max_abs_err": 2.5090381605696876e-08
+  },
+  "bma_vs_aer_n3": {
+    "max_abs_err": 2.1474504396934435e-09
+  },
+  "bma_vs_mc_n3": {
+    "max_abs_err": 0.002151722968753711,
+    "mc_standard_error": 0.0014737698511785807,
+    "samples": 20000
+  },
+  "bma_vs_aer_n4": {
+    "max_abs_err": 1.2245053582216059e-08
+  },
+  "bma_vs_mc_n4": {
+    "max_abs_err": 0.00250280971821093,
+    "mc_standard_error": 0.0011516162726437906,
+    "samples": 20000
+  },
+  "shots_aer_vs_binomial": {
+    "p1_exact": 0.49205368157060564,
+    "aer_mean": 0.4948,
+    "aer_var": 0.0011439600000000005,
+    "binomial_var": 0.0012496842801170934
+  }
+}

@@ -1,0 +1,98 @@
+{
+ "A_symbolic": {
+  "A1_sum_of_cosines": true,
+  "A1_polar_form": true,
+  "A2_two_clients": true,
+  "A3_conjugation_affine_in_cos_sin": true,
+  "A3_expectation_is_dephasing": true,
+  "A3_rotations_compose": true,
+  "A3_Y_commutes_with_RY": true,
+  "A4_mc_variance": true,
+  "A4_per_shot_is_M_equal_N": true
+ },
+ "B1_proposition1": {
+  "max_rel_error_product_vs_vm": 5.272917944753938e-14,
+  "max_rel_change_under_2pi_shifts": 2.1141515359895767e-14,
+  "max_ratio_kappa_over_sum": 0.9994588950268039,
+  "equality_gap_when_means_coincide": 4.468370709592809e-16,
+  "two_clients_max_abs_error_kappa": 2.0961010704922955e-13
+ },
+ "B2_proposition2": {
+  "exact_inputs": 20,
+  "exact_circuits_per_input": 729,
+  "exact_max_abs_enum_vs_dephased_qiskit": 9.992007221626409e-16,
+  "exact_max_abs_enum_vs_dephased_jax": 1.5801735964160457e-07,
+  "exact_max_abs_enum_vs_point_at_means": 0.11012644477844358,
+  "exact_seconds": 26.96770691871643,
+  "vm_inputs": 64,
+  "vm_median_kappa": 17.355715103987457,
+  "vm_max_abs_dephased_jax_vs_qiskit": 8.4318849236098e-08,
+  "vm_mc_mean_all_draws_max_abs_dev": 0.0009512935527311583,
+  "vm_mc_standard_error_max": 0.000661441311841261,
+  "vm_rms_ratio_to_sqrt_var_over_M": [
+   0.9990682707557123,
+   0.9974882925431122,
+   0.990386743206454,
+   0.9912211084122505,
+   1.0012168184451091,
+   0.988106279617246,
+   0.9985989629383951,
+   0.9612292316807612,
+   0.9603540810356457,
+   0.941574795080487,
+   0.953334501274833,
+   0.947337501318566,
+   0.7717500143395496,
+   0.7493192759767402,
+   0.7489966217631854
+  ]
+ },
+ "B3_corollary1_mcvar": {
+  "input_index": 125,
+  "pbar_pool": 0.5314989918889381,
+  "pbar_dephased_exact": 0.5314746329560875,
+  "var_p_over_posterior": 0.03147306248947101,
+  "repetitions": 4000,
+  "pool_draws": 131072,
+  "shot_budgets": [
+   64,
+   256,
+   1024,
+   4096,
+   16384
+  ],
+  "empirical_over_theory_variance": {
+   "per-shot": [
+    1.03138636812117,
+    0.9701775167573531,
+    0.9778127476249069,
+    1.0442992768421204,
+    1.055066412687247
+   ],
+   "M=8": [
+    1.0094193183700333,
+    1.0076999949308318,
+    0.9855102046299821,
+    0.9833099954662005,
+    0.9918506386919892
+   ],
+   "M=32": [
+    0.9681656495943994,
+    1.0200600950309795,
+    0.9639200959773655,
+    1.004915409741083,
+    1.0262469509962928
+   ],
+   "M=128": [
+    NaN,
+    0.9901557841971524,
+    1.0283737859346986,
+    0.9688738229132575,
+    0.9871935711509864
+   ]
+  },
+  "max_abs_log_ratio": 0.053603715361187854
+ },
+ "all_symbolic_identities_hold": true,
+ "seconds": 55.202553033828735
+}

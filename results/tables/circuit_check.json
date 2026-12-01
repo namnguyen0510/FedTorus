@@ -1,0 +1,13 @@
+{
+ "drawn_equals_experiment_instructions": true,
+ "encoding_gates_coloured": 8,
+ "n_instructions": 60,
+ "gate_counts": {
+  "ry": 32,
+  "cz": 28
+ },
+ "max_abs_unitary_difference": 3.3306690738754696e-16,
+ "max_abs_prob_statevector_vs_package": 2.1777684811041809e-07,
+ "max_z_aer_shots_vs_package": 2.2323732426626717,
+ "all_layers_drawing_equals_experiment": true
+}

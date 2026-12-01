@@ -1,0 +1,13 @@
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+jax[cpu]>=0.4.30   # CPUs without AVX2 (older than Intel Haswell): pip install "jax[cpu]>=0.4.30,<0.12"
+qiskit>=1.2
+qiskit-aer>=0.15
+pylatexenc>=2.10   # Qiskit circuit drawings (experiments/draw_circuit.py)
+pypdf>=4.0         # trims the white border of the circuit drawing (optional)
+sympy>=1.12        # symbolic checks (experiments/verify_propositions.py)
+plotly>=5.20       # paper figures (paper/figures.py)
+kaleido>=0.2.1     # export of the Plotly figures; kaleido 1.x needs Chrome or Chromium
+# system package: rsvg-convert (librsvg) turns the SVG figures into PDF without clipping (see README)

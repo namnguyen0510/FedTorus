@@ -1,0 +1,16 @@
+{
+ "moons": {
+  "margin": 0.03499999999999992,
+  "d": 8,
+  "qubits": 8,
+  "alpha": "0.3",
+  "seed": 5
+ },
+ "random": {
+  "margin": 0.02100000000000002,
+  "d": 4,
+  "qubits": 4,
+  "alpha": "inf",
+  "seed": 7
+ }
+}
