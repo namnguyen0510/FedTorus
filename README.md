@@ -1,7 +1,7 @@
 # FedTorus: Geometry-Aware Bayesian Federated Learning for Quantum Neural Networks (IEEE ICDCS 2027).
 
 Anonymous artifact for the double-blind submission *FedTorus: Geometry-Aware Bayesian Federated Learning
-for Quantum Neural Networks* (IEEE ICDCS 2027).
+for Quantum Neural Networks* (IEEE ICDCS 2027)
 
 This repository holds:
 
